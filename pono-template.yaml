@@ -1,0 +1,9 @@
+id: base
+category: base
+name: { fr: Base Pono, en: Pono base }
+description:
+  fr: Le squelette d'une app Pono, pour les templates qui n'ont pas de code de départ.
+  en: The skeleton of a Pono app, for templates without starter code.
+stack: [TanStack Start, Netlify]
+skills: [pono-basics, no-secrets, app-shape]
+needs: [hosting]
